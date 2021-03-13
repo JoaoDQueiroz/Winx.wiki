@@ -7,7 +7,7 @@ Definir quem e o quê pode ter interação com o negócio
 
 ## Atividades de negócio
 
-Nosso Projeto faz a ponte entro o Cliente necessita de assistência técnica e o Técnico disponível no momento, no qual a principal atividade é o técnico fazer o deslocamento até a residência do cliente e posteriormente a execução do serviço de manutenção. São feitos comumente consertos em Máquinas de lavar, Geladeiras, Micro-ondas , Frigobares entre outros eletrodomésticos.
+Nosso Projeto faz a ponte entre o Cliente necessita de assistência técnica e o Técnico disponível no momento, no qual a principal atividade é o técnico fazer o deslocamento até a residência do cliente e posteriormente a execução do serviço de manutenção. São feitos comumente consertos em Máquinas de lavar, Geladeiras, Micro-ondas , Frigobares entre outros eletrodomésticos.
 
 
 ## Informações de entrada e saída de cada atividade
