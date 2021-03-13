@@ -5,8 +5,10 @@ Com base em experiências reais com suporte técnico, concordamos que uma das re
 2) Definir as fronteiras do negócio a ser modelado.
 Definir quem e o quê pode ter interação com o negócio
 
-Cliente: Pessoa que pode solicitar atendimento técnico
+Cliente: Pessoa que pode solicitar atendimento técnico.
+
 Winx: Faz gestão dos pedidos dos clientes, agenda dos técnicos, pagamento do serviço e atendimento pós-venda.
+
 Técnicos:
 
 
