@@ -3,6 +3,7 @@ Equipe formada por Gisely Garcia, João Vitor e Matheus Silvestre. Um pouco sobr
 <img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/1588349315135.jpg?raw=true" alt="" width="180" height="180">
 Gisely Garcia - Apaixonada por animais que ingressou na área de tecnologia. Gerente de vendas no grupo voluntário Cãolidario e Estagiária de TI com foco em gestão de projetos e relacionamento com cliente.
 
+<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/joaodq.jpeg" alt="" width="180" height="180">
 
 
 João Vitor - Apaixonado pelo Corinthians e Pizza que ingressou na área de tecnologia. Estagiário que domina o servidor de Rainbow6 às sextas-feiras.
