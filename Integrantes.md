@@ -4,5 +4,10 @@ Gisely - Apaixonada por animais que ingressou na área de tecnologia. Gerente de
 
 João Vitor - Apaixonado pelo Corinthians e Pizza que ingressou na área de tecnologia. Estagiário que domina o servidor de Rainbow6 às sextas-feiras.
 
-Matheus Silvestre - Apaixonado por basquete que ingressou na área de tecnologia. Técnico em informática formado pela ETEC ANHANGUERA, e entusiasta de Xadrez.
+
+![](file:///C:/Users/Silvestre/Desktop/Fotos/118762707_1386091848253802_6539158825272851932_o%20(2).jpg)
+
+
+
+Silvestre Gatão - Apaixonado por basquete que ingressou na área de tecnologia. Técnico em informática formado pela ETEC ANHANGUERA, e entusiasta de Xadrez.
 
