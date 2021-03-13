@@ -15,3 +15,5 @@ Faça uma lista das atividades de negócio que cada elemento participa
 
 
 ## Diagrama do fluxo de atividade
+
+![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/DiagramaProjetoSoftware.jpg)
