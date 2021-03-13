@@ -9,7 +9,7 @@ Cliente: Pessoa que pode solicitar atendimento técnico.
 
 Winx: Faz gestão dos pedidos dos clientes, agenda dos técnicos, pagamento do serviço e atendimento pós-venda.
 
-Técnicos:
+Técnicos: Realiza visita técnica.
 
 
 ## Atividades de negócio
