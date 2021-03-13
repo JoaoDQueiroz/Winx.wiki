@@ -1,6 +1,6 @@
 Equipe formada por Gisely Garcia, João Vitor e Matheus Silvestre. Um pouco sobre a equipe:
 
-<img src="img_girl.jpg" alt="Girl in a jacket" width="500" height="600">
+<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/1588349315135.jpg?raw=true" alt="" width="300" height="300">
 Gisely Garcia - Apaixonada por animais que ingressou na área de tecnologia. Gerente de vendas no grupo voluntário Cãolidario e Estagiária de TI com foco em gestão de projetos e relacionamento com cliente.
 
 João Vitor - Apaixonado pelo Corinthians e Pizza que ingressou na área de tecnologia. Estagiário que domina o servidor de Rainbow6 às sextas-feiras.
