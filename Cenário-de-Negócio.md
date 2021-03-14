@@ -3,11 +3,11 @@ Com base em experiências reais com suporte técnico, concordamos que uma das re
 
 ## Fronteiras
 
-Cliente: Pessoa que pode solicitar atendimento técnico.
+**Cliente:** Pessoa que pode solicitar atendimento técnico.
 
-Winx: Realiza a gestão dos pedidos dos clientes, agenda dos técnicos, pagamento do serviço e atendimento pós-venda.
+**Winx:** Realiza a gestão dos pedidos dos clientes, agenda dos técnicos, pagamento do serviço e atendimento pós-venda.
 
-Técnicos: Realiza visita técnica.
+**Técnicos:** Realiza visita técnica.
 
 
 ## Atividades de negócio
