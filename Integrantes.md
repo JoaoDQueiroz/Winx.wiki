@@ -1,4 +1,4 @@
-Equipe formada por Gisely Garcia, João Vitor e Matheus Silvestre. Um pouco sobre a equipe:
+Um pouco sobre a equipe:
 
 
 ## Gisely Garcia 
