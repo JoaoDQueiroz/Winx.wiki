@@ -1,3 +1,5 @@
+<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/wiki.png" alt="" width="1920" height="312">
+
 Meio Windows, meio Linux e 100% clube das Winx 🧚‍♀️
 
 ### WINX Assistência Técnica
