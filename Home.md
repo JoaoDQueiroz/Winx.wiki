@@ -7,7 +7,7 @@ Nossa Missão: Sermos os melhores naquilo que nos propusermos a fazer, com foco 
 
 Nossa Visão: Tornar-se referência número 1 no mercado de assistência técnica satisfazendo nossos clientes, fornecendo o serviço de qualidade que eles procuram.
 
-Nossos Valores:
+**Nossos Valores:**
 
 * Ética
 * Transparência
