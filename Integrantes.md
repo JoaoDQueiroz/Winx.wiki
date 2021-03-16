@@ -11,6 +11,6 @@ Um pouco sobre a equipe:
 
 
 ## Matheus Silvestre 
-<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Silvestre.jpg?raw=true" alt="" width="180" height="180">
+<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Silvestre_.jpeg?raw=true" alt="" width="180" height="180">
 - Apaixonado por basquete que ingressou na área de tecnologia. Técnico em informática formado pela ETEC ANHANGUERA, e entusiasta de Xadrez.
 
