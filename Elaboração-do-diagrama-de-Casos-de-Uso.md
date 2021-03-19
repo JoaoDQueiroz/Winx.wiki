@@ -26,18 +26,12 @@ Atores
 Ator	Descrição
 Cliente:	
 Sistema:	
-Técnico:	
-Usos
+Técnico:
+	
 
-Uso
 
-Descrição
-
-Solicitar visita técnica - 
-Aprovar visita(sistema)-
-Realizar atendimento (técnico) -
-
-| Primeiro cabeçalho  |  Segundo cabeçalho  |
+| Uso  |  Descrição  |
 | ------------------- | ------------------- |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
+|  Solicitar visita técnica |  Célula de conteúdo |
+|  Aprovar Solicitação |  Célula de conteúdo |
+|  Aceita Solicitação de atendimento |  Célula de conteúdo |
