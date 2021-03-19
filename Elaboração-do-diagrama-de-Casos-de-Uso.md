@@ -32,6 +32,6 @@ Técnico:
 
 | Uso  |  Descrição  |
 | ------------------- | ------------------- |
-|  Solicitar visita técnica |  Célula de conteúdo |
-|  Aprovar Solicitação |  Célula de conteúdo |
+|  Solicita visita técnica |  Célula de conteúdo |
+|  Aprova Solicitação |  Célula de conteúdo |
 |  Aceita Solicitação de atendimento |  Célula de conteúdo |
