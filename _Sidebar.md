@@ -9,5 +9,5 @@ Winx
 
 **Especificações**
 * UC001 Solicita visita técnica
-* UC002 Aprova solicitação
+* [UC002 Aprova solicitação](https://github.com/JoaoDQueiroz/Winx/wiki/Aprova-solicitação)
 * UC003 Aceita Solicitação de atendimento
