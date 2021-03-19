@@ -1,12 +1,14 @@
 ### **Caso de solicita visita - Visão Cliente**
 | Identificador  |  UC001  |
 | ------------------- | ------------------- |
-|  Nome |  Solicita Visita |
-|  Atores |  Cliente (Principal) |
-|  Sumário |  Permitir Cliente realizar solicitação de visita técnica no aplicativo Winx Assistência Técnica |
-|  Complexidade |Alta|
-|  Regras de negócio |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
+|  Nome |  Solicita Visita; |
+|  Atores |  Cliente (Principal); |
+|  Sumário |  Permitir Cliente realizar solicitação de visita técnica no aplicativo Winx Assistência Técnica; |
+|  Complexidade ||
+|  Pré condições |  Formulário para cadastro é exibido; |
+|  Pós condições |  Dados do cliente são armazenados, <br> Solicitação é registrada; |
+|  Pontos de Inclusão |  Não há |
+|  Pontos de Extensão |  Não há |
 
 ### **Fluxo Principal**
 | Ações do Ator |  Ações do Sistema  |
@@ -17,3 +19,11 @@
 
 
 ### **Fluxo Alternativo**
+|Ações de Ator |  Ações do Sistema  |
+| ------------------- | ------------------- |
+|  Célula de conteúdo |  Célula de conteúdo |
+|  Célula de conteúdo |  Célula de conteúdo |
+
+
+
+
