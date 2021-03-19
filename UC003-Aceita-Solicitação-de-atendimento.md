@@ -1,0 +1,1 @@
+Casos de aceita solicitação
