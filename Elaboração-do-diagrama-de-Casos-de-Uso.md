@@ -11,13 +11,6 @@ Processos de atividades que cada ator participa do cenário:
 * 	 **Sistema:** Aprova solicitação
 * 	 **Técnico:** Aceita Solicitação de atendimento
 
-	
-4)  Para cada ator liste os processos  (atividades de mais alto nível - macro) que ele (ator) participa no cenário
-
-	
-		
-5) Desenhe o diagrama de casos de uso, sendo que cada processo é um candidato a uso do sistema
-
 ![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Tons%20Pastéis.jpeg)
 
 
