@@ -8,4 +8,6 @@ Winx
 * [Elaboração do diagrama de Casos de Uso](https://github.com/JoaoDQueiroz/Winx/wiki/Elabora%C3%A7%C3%A3o-do-diagrama-de-Casos-de-Uso)
 
 **Especificações**
-* Solicita visita técnica
+* UC001 Solicita visita técnica
+* UC002 Aprova solicitação
+* UC003 Aceita Solicitação de atendimento
