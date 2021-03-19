@@ -1,5 +1,19 @@
+### **Caso de solicita visita - Visão Cliente**
+| Identificador  |  UC001  |
+| ------------------- | ------------------- |
+|  Nome |  Solicita Visita |
+|  Atores |  Cliente (Principal) |
+|  Sumário |  Permitir Cliente realizar solicitação de visita técnica no aplicativo Winx Assistência Técnica |
+|  Complexidade |Alta|
+|  Regras de negócio |  Célula de conteúdo |
+|  Célula de conteúdo |  Célula de conteúdo |
+
 ### **Fluxo Principal**
 | Ações do Ator |  Ações do Sistema  |
 | ------------------- | ------------------- |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
+|  1. Cliente informa dados como CPF e e-mail para realização do cadastro e solicita visita técnica; |  2. Sistema busca por e-mail ou CPF no banco de dados para verificar se já existe cadastro;<br>3. Sistema exibe formulário com identificação do cliente (Nome completo, endereço residencial ou comercial, modelo do aparelho danificado); |
+| 4. Cliente preenche formulário e envia; | 5. Sistema valida dados preenchidos e armazena; <br> 6. Sistema avalia nível de prioridade da solicitação; <br>  7. Sistema verifica e disponibiliza agenda com datas livres para o atendimento;  |
+| 8. Cliente seleciona data do atendimento e submete |  9. Recebe data escolhida pelo cliente e disponibiliza ordem de atendimento para os técnicos; |
+
+
+### **Fluxo Alternativo**
