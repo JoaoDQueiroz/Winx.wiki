@@ -19,15 +19,13 @@ Processos de atividades que cada ator participa do cenário:
 5) Desenhe o diagrama de casos de uso, sendo que cada processo é um candidato a uso do sistema
 
 
-6) Elabore um dicionário de dados que descreva resumidamente os atores e os usos
+**Dicionário de dados dos atores e os usos**
 
-
-Atores
-Ator	Descrição
-Cliente:	
-Sistema:	
-Técnico:
-	
+| Ator  |  Descrição  |
+| ------------------- | ------------------- |
+|  Cliente |  Célula de conteúdo |
+|  Sistema |  Célula de conteúdo |
+|  Técnico|  Célula de conteúdo |	
 
 
 | Uso  |  Descrição  |
