@@ -15,3 +15,19 @@
 |  Pós condições |  Célula de conteúdo |
 |  Ponto de Inclusão |  Célula de conteúdo |
 |  Pontos de Extensão |  Célula de conteúdo |
+
+## Fluxo Principal
+
+| Ações do Ator  | Ações do Sistema  |
+| ------------------- | ------------------- |
+|  1. |  Célula de conteúdo |
+|  Atores |  Célula de conteúdo |
+|  Sumário |  Célula de conteúdo |
+|  Complexidade |  Célula de conteúdo |
+|  Pré condições |  Célula de conteúdo |
+|  Pós condições |  Célula de conteúdo |
+|  Ponto de Inclusão |  Célula de conteúdo |
+|  Pontos de Extensão |  Célula de conteúdo |
+
+## Fluxos Alternativos:
+
