@@ -18,6 +18,8 @@ Processos de atividades que cada ator participa do cenário:
 		
 5) Desenhe o diagrama de casos de uso, sendo que cada processo é um candidato a uso do sistema
 
+![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Tons%20Pastéis.jpeg)
+
 
 
 **Dicionário de dados dos atores e os usos**
