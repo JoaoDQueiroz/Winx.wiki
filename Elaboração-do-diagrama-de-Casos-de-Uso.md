@@ -19,6 +19,7 @@ Processos de atividades que cada ator participa do cenário:
 5) Desenhe o diagrama de casos de uso, sendo que cada processo é um candidato a uso do sistema
 
 
+
 **Dicionário de dados dos atores e os usos**
 
 | Ator  |  Descrição  |
