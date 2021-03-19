@@ -3,3 +3,6 @@ Winx
 * [Sobre o sistema](https://github.com/JoaoDQueiroz/Winx/wiki/Sobre-o-sistema)
 * [Integrantes](https://github.com/JoaoDQueiroz/Winx/wiki/Integrantes)
 * [Cenário de Negócio](https://github.com/JoaoDQueiroz/Winx/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio)
+
+Casos de Uso
+* [Elaboração](https://github.com/JoaoDQueiroz/Winx/wiki/Elabora%C3%A7%C3%A3o-do-diagrama-de-Casos-de-Uso)
