@@ -11,12 +11,12 @@
 | ------------------- | ------------------- |
 |  **Identificador** |  **UC002** |
 |  Célula de conteúdo |  Célula de conteúdo |
-|  Nome |   |
-|  Atores |   |
-|  Sumário |   |
+|  Nome | Aprova Solicitação  |
+|  Atores | Sistema  |
+|  Sumário | Aprovar solicitação de atendimento feita por um cliente e disponibilizar serviço para um técnico da Winx Assistência Técnica  |
 |  Complexidade |   |
-|  Pré condições |   |
-|  Pós condições |   |
+|  Pré condições | Deve existir pelo menos uma solicitação de atendimento feita por um cliente   |
+|  Pós condições | Solicitação de atendimento é aprovada; <br> A solicitação de atendimento é enviada para um técnico |
 |  Pontos de Inclusão |  Não há |
 |  Pontos de Extensão |  Não há |
 
