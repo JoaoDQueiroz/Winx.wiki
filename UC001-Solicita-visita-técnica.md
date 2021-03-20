@@ -8,7 +8,7 @@
 |  Nome |  Solicita Visita; |
 |  Atores |  Cliente (Principal); |
 |  Sumário |  Permitir Cliente realizar solicitação de visita técnica no aplicativo Winx Assistência Técnica; |
-|  Complexidade ||
+|  Complexidade | Média|
 |  Pré condições |  Formulário para cadastro é exibido; |
 |  Pós condições |  Dados do cliente são armazenados, <br> Solicitação é registrada; |
 |  Pontos de Inclusão |  Não há |
@@ -41,8 +41,7 @@
 |   |Fluxo alternativo - Passo 14 - Cliente não efetua pagamento|
 | ------------------- | ------------------- |
 |**Ações de Ator** | **Ações do Sistema**  |
-| | 5. Sistema registra que o pagamento;<br> 3. Sistema volta para página de Login;<br> |
-|  Célula de conteúdo |  Célula de conteúdo |
+| | 14. Sistema registra que o pagamento não foi efetuado;<br> 15. Sistema volta para o passo 13;<br> |
 
 
 
