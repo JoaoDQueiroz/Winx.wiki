@@ -7,11 +7,11 @@
 ## Caso de aceita solicitação - Visão Técnico
 | Identificador  |  UC003  |
 | ------------------- | ------------------- |
-|  Nome |  Célula de conteúdo |
-|  Atores |  Célula de conteúdo |
-|  Sumário |  Célula de conteúdo |
-|  Complexidade |  Célula de conteúdo |
-|  Pré condições |  Célula de conteúdo |
+|  Nome |  Aceita solicitação |
+|  Atores |  Técnico |
+|  Sumário |  Liberar a visita no cliente de um técnico da Winx Assistência Técnica |
+|  Complexidade |  Média |
+|  Pré condições |  Formulário com dados dados do cliente preenchido |
 |  Pós condições |  Célula de conteúdo |
 |  Ponto de Inclusão |  Célula de conteúdo |
 |  Pontos de Extensão |  Célula de conteúdo |
@@ -20,9 +20,9 @@
 
 | Ações do Ator  | Ações do Sistema  |
 | ------------------- | ------------------- |
-|  1. |  Célula de conteúdo |
-|  Atores |  Célula de conteúdo |
-|  Sumário |  Célula de conteúdo |
+|  1. Recebe solicitação do cliente com dados completos.|  2.Sistema encaminha datas para técnico escolher. |
+|  3.Técnico escolhe data para realizar a visita e envia ao sistema. |  4. Sistema confirma e envia ao técnico documento de confirmação. |
+|  5.Realiza avaliação do produto com defeito.<br> 6.Informa ao cliente qual será o reparo necessário, peças e valor do atendimento. |  Célula de conteúdo |
 |  Complexidade |  Célula de conteúdo |
 |  Pré condições |  Célula de conteúdo |
 |  Pós condições |  Célula de conteúdo |
