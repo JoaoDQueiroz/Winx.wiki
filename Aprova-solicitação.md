@@ -36,10 +36,11 @@
 |**Ações de Ator** | **Ações do Sistema**  |
 | | 2. Sistema informa que não existem solicitações pendentes;<br> 3. Retorna ao menu principal; |
 
-|   |Fluxo alternativo - Passo 5 - Local do serviço inválido|
+|   |Fluxo alternativo - Passo 9 - Os valores não condizem com o tipo de serviço prestado |
 | ------------------- | ------------------- |
 |**Ações de Ator** | **Ações do Sistema**  |
-| | 5. Sistema informa que o endereço não existe; <br> 6. Sistema pede para que o candidato entre em contato com o suporte; <br>  |
+| 9. Representante informa ao sistema que o valor não condiz com o serviço prestado; | 10. Sistema solicita ao técnico mais detalhes sobre os serviços, tais como: notas fiscais; |
+|  11. Representante recebe os comprovantes fornecidos; <br> 12. Envia valor do serviço ratificado ao sistema; |  13. Segue para o passo 10; |
 
 |  Célula de conteúdo |  Célula de conteúdo |
 |  Célula de conteúdo |  Célula de conteúdo |
