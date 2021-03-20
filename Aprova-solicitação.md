@@ -25,8 +25,9 @@
 | ------------------- | ------------------- |
 |  1. Representante da Winx busca por solicitações pendentes;  |  2. Sistema exibe as solicitações de atendimento pendentes por nível de prioridade;  |
 |  3. Representante escolhe a solicitação com maior prioridade; |  4. Sistema exibe informações detalhadas da solicitação; |
-|  5. Representante direciona a solicitação para o técnico mais próximo do local de atendimento; |  6. Sistema aprova a solicitação; |
-|  Célula de conteúdo |  Célula de conteúdo |
+|  5. Representante direciona a solicitação para o técnico mais próximo do local de atendimento; |  6. Sistema aprova a solicitação; <br> 7. Recebe os valores dos serviços prestados pelo Técnico; <br> 8. Envia para o representante analisar;  |
+| 9. Analisa e aprova os valores do serviço;  |  10. Envia as opções de pagamento para o cliente; <br> 11. Recebe pagamento; <br> 12. Efetua pagamento ao Técnico; <br> 13. Recebe histórico do serviço realizado; <br> 14. Solicita avaliação do Cliente; <br> |
+|  15. Recebe o feedback do atendimento; <br> 16. Representante finaliza o atendimento pelo sistema; | 17. Registra finalização;  |
 
 ### **Fluxo Alternativo**
 |Ações de Ator |  Ações do Sistema  |
