@@ -9,7 +9,7 @@
 
 |   |  Aprova Solicitação  |
 | ------------------- | ------------------- |
-|  Identificador |  UC002 |
+|  **Identificador** |  **UC002** |
 |  Célula de conteúdo |  Célula de conteúdo |
 |  Nome |   |
 |  Atores |   |
