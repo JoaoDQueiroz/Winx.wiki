@@ -11,3 +11,5 @@
 * [UC001 Solicita visita técnica](https://github.com/JoaoDQueiroz/Winx/wiki/UC001-Solicita-visita-técnica)
 * [UC002 Aprova solicitação](https://github.com/JoaoDQueiroz/Winx/wiki/Aprova-solicitação)
 * [UC003 Aceita Solicitação de atendimento](https://github.com/JoaoDQueiroz/Winx/wiki/UC003-Aceita-Solicita%C3%A7%C3%A3o-de-atendimento)
+
+**[Video explicativo: Modelo de Casos de Uso](https://github.com/JoaoDQueiroz/Winx/wiki/Video-Explicativo-:-Modelo-de-Casos-de-Uso)**
