@@ -1,1 +1,0 @@
-<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/thumb.png" alt="" width="1280" height="500">
