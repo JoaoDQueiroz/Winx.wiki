@@ -9,9 +9,9 @@ Atores:
 Processos de atividades que cada ator participa do cenário:
 * 	 **Cliente:** Solicita visita técnica
 * 	 **Sistema:** Aprova solicitação
-* 	 **Técnico:** Aceita Solicitação de atendimento
+* 	 **Técnico:** Recebe Solicitação de atendimento
 
-![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Tons%20Pastéis.jpeg)
+![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/DiagramaCasosDeUso.png)
 
 
 
