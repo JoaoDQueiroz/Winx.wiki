@@ -2,12 +2,12 @@
 
 **TIA:** 41903511
 
-**Especificação do processo de aceitar solicitação de atendimento**
+**Especificação do processo de Realiza atendimento**
 
-## Caso de aceita solicitação - Visão Técnico
+## Caso de Realiza atendimento - Visão Técnico
 | Identificador  |  UC003  |
 | ------------------- | ------------------- |
-|  Nome |  Aceita solicitação |
+|  Nome |  Realiza solicitação |
 |  Atores |  Técnico |
 |  Sumário |  Recebe solicitação aprovada pela Winx Assistência Técnica |
 |  Complexidade |  Média |
