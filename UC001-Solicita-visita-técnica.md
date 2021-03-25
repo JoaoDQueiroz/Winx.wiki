@@ -19,7 +19,7 @@
 | ------------------- | ------------------- |
 |  1. Cliente informa dados como CPF e e-mail para realização do cadastro e solicita visita técnica; |  2. Sistema busca por e-mail ou CPF no banco de dados para verificar se já existe cadastro;<br>3. Sistema exibe formulário com identificação do cliente (Nome completo, endereço residencial ou comercial, modelo do aparelho danificado); |
 | 4. Cliente preenche formulário e envia; | 5. Sistema valida dados preenchidos e armazena; <br> 6. Sistema avalia nível de prioridade da solicitação; <br>  7. Sistema verifica e disponibiliza agenda com datas livres para o atendimento;  |
-| 8. Cliente seleciona data do atendimento e submete; |  9. Recebe data escolhida pelo cliente e disponibiliza ordem de atendimento para os técnicos;<br> 10. Recebe confirmação de atendimento do técnico e envia juntamente com a data para o cliente; |
+| 8. Cliente seleciona data do atendimento e submete; |  9.Sistema recebe data escolhida pelo cliente e disponibiliza ordem de atendimento para os técnicos;<br> 10.Sistema recebe confirmação de atendimento do técnico e envia juntamente com a data para o cliente; |
 | 11. Cliente recebe confirmação com a data de atendimento e informações sobre o técnico responsável(Por e-mail ou no APP);|12. Sistema Registra solicitação; |
 |  13.Cliente recebe cobrança; <br> 14. Cliente efetua pagamento; <br> 15. Cliente recebe solicitação de avaliação e avalia serviço; |16. Sistema Registra Avaliação;   |
 
