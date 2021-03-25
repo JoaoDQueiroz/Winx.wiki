@@ -11,7 +11,7 @@ Processos de atividades que cada ator participa do cenário:
 * 	 **Sistema:** Aprova solicitação
 * 	 **Técnico:** Realiza Solicitação de atendimento
 
-![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Diagrama.png)
+![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/DiagramaCasosDeUso.png)
 
 
 
