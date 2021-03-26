@@ -37,5 +37,5 @@
 |Fluxo alternativo - Passo 5 - Técnico não pode comparecer no dia da visita.   ||
 | ------------------- | ------------------- |
 |**Ações de Ator** | **Ações do Sistema**  |
-|5. Técnico informa no sistema que não poderá comparecer no dia do atendimento agendado. |6. Sistema volta para o passo 1.  |
+|5. Técnico informa no sistema que não poderá comparecer no dia do atendimento agendado. |6. Sistema volta para o passo 1.               |
 
