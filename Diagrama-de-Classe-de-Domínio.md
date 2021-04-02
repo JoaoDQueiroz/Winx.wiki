@@ -7,19 +7,19 @@
 
 
 ##  Dicionário - Identidade Conceitual das Classes
-### Pessoa
+### Pessoa - João
 Descrição:
-### Cliente
+### Cliente - João 
 Descrição:
-### Representante
+### Representante - João
 Descrição:
-### Técnico
+### Técnico - João
 Descrição:
-### Solicitação
+### Solicitação - Gisely
 Descrição:
-### Agendamento
+### Agendamento - Gisely
 Descrição:
-### Pagamento
+### Pagamento - Matheus
 Descrição:
-### Serviço
+### Serviço - Matheus
 Descrição:
