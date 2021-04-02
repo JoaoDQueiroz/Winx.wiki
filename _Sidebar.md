@@ -13,3 +13,6 @@
 * [UC003 Realiza atendimento](https://github.com/JoaoDQueiroz/Winx/wiki/UC003-Realiza-atendimento)
 
 **[Video explicativo: Modelo de Casos de Uso](https://github.com/JoaoDQueiroz/Winx/wiki/Video-Explicativo-:-Modelo-de-Casos-de-Uso)**
+
+**Diagrama de Classe de Domínio**
+**[Diagrama de Classe de Domínio](https://github.com/JoaoDQueiroz/Winx/wiki/Diagrama-de-Classe-de-Dom%C3%ADnio)**
