@@ -30,6 +30,9 @@ Classe Solicitação consta as informações do endereço,tipo do aparelho, desc
 |  Descrição | Nesse atributo o cliente descreve o problema com o máximo de detalhes desde se o aparelho é de uso comercial ou residencial e o problema especificado. |
 |  Cód_Solicitação |  Cada solicitação contém um código para podermos fazer referências, enviar ao técnico responsável e cobrar do cliente no final da solicitação.|
 
+**Multiplicidades da classe Solicitação:**
+
+
 ### Agendamento 
 Classe Agendamento consta as informações de data(dia, mês e ano) e hora do agendamento da visita técnica.
 
@@ -37,6 +40,9 @@ Classe Agendamento consta as informações de data(dia, mês e ano) e hora do ag
 | ------------------- | ------------------- |
 |  Data |  Dia, mês e ano do dia agendado para a visita técnica. |
 |  Hora |  Horário agendado para a visita técnica. |
+
+**Multiplicidades da classe Agendamento:**
+
 
 ### Pagamento - Matheus
 Descrição:
