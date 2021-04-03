@@ -4,8 +4,11 @@
 
 ## Substantivos:
 -
--
--
+- Aparelho
+- Valor do serviço
+- Conserto
+- Técnico
+- Representante
 
 
 ##  Dicionário - Identidade Conceitual das Classes
@@ -17,10 +20,24 @@ Descrição:
 Descrição:
 ### Técnico - João
 Descrição:
-### Solicitação - Gisely
-Descrição:
-### Agendamento - Gisely
-Descrição:
+### Solicitação 
+Classe Solicitação consta as informações do endereço,tipo do aparelho, descrição e o código da solicitação 
+
+| Atributos  |  Descrição  |
+| ------------------- | ------------------- |
+|  Endereço |  Como o endereço do cadastro do cliente pode ser diferente do endereço em que ele deseja o reparo do aparelho, esse atributo representa o endereço em que o cliente necessita da visita técnica. |
+|  Tipo do Aparelho |  Como existem vários tipos de aparelhos, esse atributo representa o tipo do aparelho. |
+|  Descrição | Nesse atributo o cliente descreve o problema com o máximo de detalhes desde se o aparelho é de uso comercial ou residencial e o problema especificado. |
+|  Cód_Solicitação |  Cada solicitação contém um código para podermos fazer referências, enviar ao técnico responsável e cobrar do cliente no final da solicitação.|
+
+### Agendamento 
+Classe Agendamento consta as informações de data(dia, mês e ano) e hora do agendamento da visita técnica.
+
+| Atributos  |  Descrição  |
+| ------------------- | ------------------- |
+|  Data |  Dia, mês e ano do dia agendado para a visita técnica. |
+|  Hora |  Horário agendado para a visita técnica. |
+
 ### Pagamento - Matheus
 Descrição:
 ### Serviço - Matheus
