@@ -12,14 +12,31 @@
 
 
 ##  Dicionário - Identidade Conceitual das Classes
-### Pessoa - João
-Descrição:
-### Cliente - João 
-Descrição:
-### Representante - João
-Descrição:
-### Técnico - João
-Descrição:
+### Pessoa
+
+A classe Pessoa é composta pelos principais atributos de todos atores do sistema (cliente, representante e técnico)  
+
+| Atributos  |  Descrição  |
+| ------------------- | ------------------- |
+|  Nome |  Nome completo da pessoa |
+|  CPF |  Cadastro de Pessoa Física |
+| Telefone | Telefone para contato |
+| Endereço | Endereço residencial |
+| E-mail | E-mail de acesso ao sistema |
+| Senha | Senha cadastrada para acesso |
+
+### Cliente
+
+Classe-filha de Pessoa, portanto herda seus atributos.
+
+### Representante 
+
+Classe-filha de Pessoa, portanto herda seus atributos.
+
+### Técnico 
+
+Classe-filha de Pessoa, portanto herda seus atributos.
+
 ### Solicitação 
 Classe Solicitação consta as informações do endereço,tipo do aparelho, descrição e o código da solicitação 
 
