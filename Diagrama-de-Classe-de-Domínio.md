@@ -45,6 +45,15 @@ Classe Agendamento consta as informações de data(dia, mês e ano) e hora do ag
 
 
 ### Pagamento - Matheus
-Descrição:
+
+| Atributos  |  Descrição  |
+| ------------------- | ------------------- |
+|  Valor Total | Atributo que contém o valor total que será pago pelo cliente, referente ao serviço prestado.   |
+| Forma |  Esse atributo representa o formato de pagamento que o cliente irá usar , podendo ser no cartão ou em dinheiro. |
+
+
 ### Serviço - Matheus
-Descrição:
+| Atributos  |  Descrição  |
+| ------------------- | ------------------- |
+|  Valor | Nesse atributo consta o valor proposto pelo técnico, segundo o serviço que foi executado.   |
+| Descrição | Atributo no qual há um relatório detalhado de todas ações técnicas que foram feitas pelo técnico durante a manutenção do aparelho. |
