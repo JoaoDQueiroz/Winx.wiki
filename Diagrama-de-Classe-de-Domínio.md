@@ -29,6 +29,11 @@ A classe Pessoa é composta pelos principais atributos de todos atores do sistem
 
 Classe-filha de Pessoa, portanto herda seus atributos.
 
+**Multiplicidades da classe Cliente:**
+* Um ou muitos clientes podem fazer uma solicitação, porém uma solicitação é exclusiva de apenas um cliente.
+* Um ou muitos clientes podem fazer um agendamento, porém um agendamento com data, hora e endereço específico é exclusivo de apenas um cliente.
+* Um ou muitos clientes 
+
 ### Representante 
 
 Classe-filha de Pessoa, portanto herda seus atributos.
