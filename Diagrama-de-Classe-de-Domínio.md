@@ -3,7 +3,7 @@
 ![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/DiagramaDeClassesDeDomínio.png)
 
 ## Substantivos:
--
+
 - Aparelho
 - Valor do serviço
 - Conserto
@@ -47,12 +47,16 @@ Classe Solicitação consta as informações do endereço,tipo do aparelho, desc
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
+|  Cód_Solicitação |  Cada solicitação contém um código para podermos fazer referências, enviar ao técnico responsável e cobrar do cliente no final da solicitação.|
 |  Endereço |  Como o endereço do cadastro do cliente pode ser diferente do endereço em que ele deseja o reparo do aparelho, esse atributo representa o endereço em que o cliente necessita da visita técnica. |
 |  Tipo do Aparelho |  Como existem vários tipos de aparelhos, esse atributo representa o tipo do aparelho. |
 |  Descrição | Nesse atributo o cliente descreve o problema com o máximo de detalhes desde se o aparelho é de uso comercial ou residencial e o problema especificado. |
-|  Cód_Solicitação |  Cada solicitação contém um código para podermos fazer referências, enviar ao técnico responsável e cobrar do cliente no final da solicitação.|
+
 
 **Multiplicidades da classe Solicitação:**
+* A solicitação pode ter como responsável apenas um representante
+* Uma solicitação pode ter como solicitante apenas um cliente.
+* Uma solicitação tem um agendamento ligado a ela.
 
 
 ### Agendamento 
@@ -64,9 +68,10 @@ Classe Agendamento consta as informações de data(dia, mês e ano) e hora do ag
 |  Hora |  Horário agendado para a visita técnica. |
 
 **Multiplicidades da classe Agendamento:**
+* Um agendamento pode ter 1 ou muitos técnicos como responsáveis.
+* Um agendamento tem apenas um cliente como solicitante.
 
-
-### Pagamento - Matheus
+### Pagamento 
 
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
@@ -74,7 +79,7 @@ Classe Agendamento consta as informações de data(dia, mês e ano) e hora do ag
 | Forma |  Esse atributo representa o formato de pagamento que o cliente irá usar , podendo ser no cartão ou em dinheiro. |
 
 
-### Serviço - Matheus
+### Serviço
 | Atributos  |  Descrição  |
 | ------------------- | ------------------- |
 |  Valor | Nesse atributo consta o valor proposto pelo técnico, segundo o serviço que foi executado.   |
