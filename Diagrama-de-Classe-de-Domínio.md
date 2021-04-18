@@ -9,6 +9,8 @@
 - Conserto
 - Técnico
 - Representante
+- Serviço
+
 
 
 ##  Dicionário - Identidade Conceitual das Classes
@@ -51,25 +53,14 @@ Classe Solicitação consta as informações do endereço,tipo do aparelho, desc
 |  Endereço |  Como o endereço do cadastro do cliente pode ser diferente do endereço em que ele deseja o reparo do aparelho, esse atributo representa o endereço em que o cliente necessita da visita técnica. |
 |  Tipo do Aparelho |  Como existem vários tipos de aparelhos, esse atributo representa o tipo do aparelho. |
 |  Descrição | Nesse atributo o cliente descreve o problema com o máximo de detalhes desde se o aparelho é de uso comercial ou residencial e o problema especificado. |
+|  Agendamento | Nesse atributo o cliente escolhe uma das datas que o sistema disponibilizou para ele receber a visita técnica. |
 
 
 **Multiplicidades da classe Solicitação:**
 * A solicitação pode ter como responsável apenas um representante
 * Uma solicitação pode ter como solicitante apenas um cliente.
-* Uma solicitação tem um agendamento ligado a ela.
-
-
-### Agendamento 
-Classe Agendamento consta as informações de data(dia, mês e ano) e hora do agendamento da visita técnica.
-
-| Atributos  |  Descrição  |
-| ------------------- | ------------------- |
-|  Data |  Dia, mês e ano do dia agendado para a visita técnica. |
-|  Hora |  Horário agendado para a visita técnica. |
-
-**Multiplicidades da classe Agendamento:**
-* Um agendamento pode ter 1 ou muitos técnicos como responsáveis.
-* Um agendamento tem apenas um cliente como solicitante.
+* Uma solicitação pode ter apenas um pagamento.
+* Uma solicitação pode ter apenas um técnico responsável por ela.
 
 ### Pagamento 
 
