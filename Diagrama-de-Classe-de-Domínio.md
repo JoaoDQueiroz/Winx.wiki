@@ -1,6 +1,6 @@
 # Diagrama:
 
-![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/DiagramaDeClassesDeDomínio.png)
+![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/DiagramaDeClassesDeDomínio0.png)
 
 ## Substantivos:
 
