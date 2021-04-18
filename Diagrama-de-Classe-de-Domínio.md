@@ -32,17 +32,22 @@ A classe Pessoa é composta pelos principais atributos de todos atores do sistem
 Classe-filha de Pessoa, portanto herda seus atributos.
 
 **Multiplicidades da classe Cliente:**
-* Um ou muitos clientes podem fazer uma solicitação, porém uma solicitação é exclusiva de apenas um cliente.
-* Um ou muitos clientes podem fazer um agendamento, porém um agendamento com data, hora e endereço específico é exclusivo de apenas um cliente.
-* Um ou muitos clientes 
+* Um cliente faz uma ou muitas solicitações.
+* Um cliente faz um ou muitos pagamentos.
 
 ### Representante 
 
 Classe-filha de Pessoa, portanto herda seus atributos.
 
+**Multiplicidades da classe Representante:**
+* Um representante analisa uma ou muitas solicitações
+
 ### Técnico 
 
 Classe-filha de Pessoa, portanto herda seus atributos.
+**Multiplicidades da classe Técnico:**
+* Um ou muitos Técnicos atendem muitas solicitações.
+* Um técnico realiza um serviço.
 
 ### Solicitação 
 Classe Solicitação consta as informações do endereço,tipo do aparelho, descrição e o código da solicitação 
@@ -58,9 +63,9 @@ Classe Solicitação consta as informações do endereço,tipo do aparelho, desc
 
 **Multiplicidades da classe Solicitação:**
 * A solicitação pode ter como responsável apenas um representante
-* Uma solicitação pode ter como solicitante apenas um cliente.
+* Uma ou muitas solicitações podem ter como solicitante apenas um cliente.
 * Uma solicitação pode ter apenas um pagamento.
-* Uma solicitação pode ter apenas um técnico responsável por ela.
+* Muitas solicitações podem ter um ou muitos técnicos responsáveis por elas.
 
 ### Pagamento 
 
@@ -69,9 +74,9 @@ Classe Solicitação consta as informações do endereço,tipo do aparelho, desc
 |  Valor Total | Atributo que contém o valor total que será pago pelo cliente, referente ao serviço prestado.   |
 | Forma |  Esse atributo representa o formato de pagamento que o cliente irá usar , podendo ser no cartão ou em dinheiro. |
 
-* Um pagamento pode ter um cliente.
-* Um pagamento pode ter apenas uma solicitação.
-* Um pagamento pode ter apenas um serviço.
+* Um ou muitos pagamentos podem ter um cliente.
+* Um pagamento pertence a uma solicitação.
+* Um pagamento refere-se a um serviço.
 
 ### Serviço
 | Atributos  |  Descrição  |
