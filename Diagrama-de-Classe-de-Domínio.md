@@ -45,6 +45,7 @@ Classe-filha de Pessoa, portanto herda seus atributos.
 ### Técnico 
 
 Classe-filha de Pessoa, portanto herda seus atributos.
+
 **Multiplicidades da classe Técnico:**
 * Um ou muitos Técnicos atendem muitas solicitações.
 * Um técnico realiza um serviço.
