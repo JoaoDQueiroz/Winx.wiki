@@ -75,6 +75,7 @@ Classe Solicitação consta as informações do endereço,tipo do aparelho, desc
 |  Valor Total | Atributo que contém o valor total que será pago pelo cliente, referente ao serviço prestado.   |
 | Forma |  Esse atributo representa o formato de pagamento que o cliente irá usar , podendo ser no cartão ou em dinheiro. |
 
+**Multiplicidades da classe Pagamento:**
 * Um ou muitos pagamentos podem ter um cliente.
 * Um pagamento pertence a uma solicitação.
 * Um pagamento refere-se a um serviço.
@@ -85,5 +86,6 @@ Classe Solicitação consta as informações do endereço,tipo do aparelho, desc
 |  Valor | Nesse atributo consta o valor proposto pelo técnico, segundo o serviço que foi executado.   |
 | Descrição | Atributo no qual há um relatório detalhado de todas ações técnicas que foram feitas pelo técnico durante a manutenção do aparelho. |
 
+**Multiplicidades da classe Serviço:**
 * Um serviço pode ter apenas um pagamento.
 * Um serviço pode ser realizado apenas por um técnico.
