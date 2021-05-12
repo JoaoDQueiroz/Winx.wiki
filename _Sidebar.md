@@ -15,3 +15,8 @@
 **[Video explicativo: Modelo de Casos de Uso](https://github.com/JoaoDQueiroz/Winx/wiki/Video-Explicativo-:-Modelo-de-Casos-de-Uso)**
 
 * **[Diagrama de Classe de Domínio](https://github.com/JoaoDQueiroz/Winx/wiki/Diagrama-de-Classe-de-Dom%C3%ADnio)**
+
+**Protótipos de tela**
+* [UC003 Realiza atendimento](https://github.com/JoaoDQueiroz/Winx/wiki/UC001-Solicita-visita-t%C3%A9cnica)
+* [UC003 Realiza atendimento](https://github.com/JoaoDQueiroz/Winx/wiki/Prot%C3%B3tipo-Aprova-solicita%C3%A7%C3%A3o)
+* [UC003 Realiza atendimento](https://github.com/JoaoDQueiroz/Winx/wiki/UC003-Realiza-atendimento)
