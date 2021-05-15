@@ -20,10 +20,10 @@
 
 | Ações do Ator  | Ações do Sistema  |
 | ------------------- | ------------------- |
-| |  1. Sistema encaminha endereço do cliente e data pré definida para um técnico disponível; |
-|  2. Técnico recebe ordem de atendimento; |  3. Sistema envia ao técnico documento de confirmação com dados completos do cliente; |
-|  4. Técnico recebe dados completos do cliente; <br> 5. Técnico informa no sistema sua confirmação de atendimento no dia marcado;<br>6. Técnico informa ao cliente qual será o reparo necessário, peças e valor do atendimento; <br> 7. Técnico encaminha via sistema o serviço feito com valores; |  8. Sistema recebe os valores detalhados pelo técnico; <br> 9. Sistema avalia e aprova se serviços e valores estão compatíveis com o serviço feito; <br> 10. Sistema envia ao cliente opções de pagamento on-line; <br> 11. Sistema recebe o pagamento do cliente; <br> 12. Sistema efetua pagamento ao técnico; |
-|  13. Técnico recebe pagamento pelo serviço realizado;; <br> 14. Técnico finaliza serviço pelo sistema; |   |
+| |  1. Sistema encaminha informações da solicitação para um técnico disponível; |
+|  2. Técnico recebe ordem de atendimento detalhado; |  3. Sistema envia ao técnico confirmação de presença; |
+|  4. Técnico confirma presença; <br>5. Técnico encaminha via sistema qual será o reparo necessário, peças e valor do atendimento; <br>|  6. Sistema recebe os valores detalhados pelo técnico; <br> 7. Sistema avalia e aprova se serviços e valores estão compatíveis com o serviço feito; <br> 8. Sistema envia ao cliente opções de pagamento on-line; <br> 9. Sistema recebe o pagamento do cliente; <br> 10. Sistema efetua pagamento ao técnico; |
+|  11. Técnico recebe pagamento pelo serviço realizado;; <br> 12. Técnico finaliza serviço pelo sistema; |   |
 
 
 ## Fluxos Alternativos:
