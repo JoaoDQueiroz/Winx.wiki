@@ -18,5 +18,5 @@
 
 **Protótipos de tela**
 * [Protótipo - Solicita visita técnica](https://github.com/JoaoDQueiroz/Winx/wiki/Prot%C3%B3tipo-Solicita-Visita-T%C3%A9cnica)
-* [Protótipo - Aprova solicitação](https://github.com/JoaoDQueiroz/Winx/wiki/Prot%C3%B3tipo-Aprova-solicita%C3%A7%C3%A3o)
+* [Protótipo - Aprova solicitação](https://github.com/JoaoDQueiroz/Winx/wiki/Protótipo---Aprova-Solicitação)
 * [Protótipo - Realiza atendimento](https://github.com/JoaoDQueiroz/Winx/wiki/Prot%C3%B3tipo-Realiza-atendimento)
