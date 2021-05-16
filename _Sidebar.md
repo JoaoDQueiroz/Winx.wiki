@@ -17,6 +17,6 @@
 * **[Diagrama de Classe de Domínio](https://github.com/JoaoDQueiroz/Winx/wiki/Diagrama-de-Classe-de-Dom%C3%ADnio)**
 
 **Protótipos de tela**
-* [Protótipo - Solicita visita técnica](https://github.com/JoaoDQueiroz/Winx/wiki/Prot%C3%B3tipo-Solicita-Visita-T%C3%A9cnica)
+* [Protótipo - Solicita visita técnica](https://github.com/JoaoDQueiroz/Winx/wiki/Protótipo---Solicita-visita-técnica)
 * [Protótipo - Aprova solicitação](https://github.com/JoaoDQueiroz/Winx/wiki/Protótipo---Aprova-Solicitação)
 * [Protótipo - Realiza atendimento](https://github.com/JoaoDQueiroz/Winx/wiki/Prot%C3%B3tipo-Realiza-atendimento)
