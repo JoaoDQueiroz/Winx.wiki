@@ -26,7 +26,7 @@ Após clicar no botão "Área de Atendimento" o técnico é direcionado a tela c
 
 Clicando no botão "detalhar" ele insere os detalhes da solicitação que seriam: detalhe do serviço, valor e peças que foram utilizadas.
 
-![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prot%C3%B3tipo/5.PNG?raw=true)
+![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prot%C3%B3tipo/9.PNG?raw=true)
 
 Após clicar no botão "enviar" o sistema informa que os detalhes foram enviados com sucesso para o administrador da Winx e deverá aguardar o pagamento ser efetuado (pois o mesmo precisa de uma análise de um administrador).
 
