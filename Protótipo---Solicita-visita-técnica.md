@@ -12,17 +12,22 @@
 <p align="center">Logo em seguida será exibido uma tela, onde podemos selecionar qual tipo de aparelho(Que oferecemos serviço)que necessita de manutenção:</p>
 
 <img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/2.png" width="200">
-<p align="center">:</p>
+<p align="center">Após isso, temos uma tela onde podemos escolher a marca do aparelho:</p>
 
 <img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/3.png" width="200">
+<p align="center">Caso o nome da marca não esteja especificado no menu, selecionamos a opção "outro", que redireciona para essa tela onde podemos digitar o nome da maraca:</p>
 
 <img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/4.png" width="200">
+<p align="center"> Aqui podemos descrever detalhadamente o problema do aparelho:</p>
 
 <img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/5.png" width="200">
+<p align="center"> Nessa tela é preenchido um formulário com informações importantes para criação da solicitação:</p>
 
 <img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/6.png" width="200">
+<p align="center"> Logo em seguida é exibido pelo sistema uma tela, onde é possível escolher uma data para o atendimento, que melhor supre as necessidades do cliente, baseado no nível de prioridade, avaliado pelo sistema: </p>
 
 <img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/7.png" width="200">
+<p align="center">Depois disso, é exibido uma tela, com todas as informações referente a solicitação já levantadas até o momento, onde é necessário que o cliente revise e envie a solicitação caso esteja tudo correto:</p>
 
 <img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/8.png" width="200">
 
