@@ -27,12 +27,12 @@ Após a realização do serviço do chamado que foi direcionado anteriormente, o
 
 O representante analisa e aprova os valores do serviço do chamado:
 
-<p><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prototipo/8.png" width="250">⠀⠀<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prototipo/9.png" width="250">⠀⠀<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prototipo/10.png" width="250"></p>
+<p><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prototipo/8.png" width="250">⠀⠀<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prototipo/9.png" width="250">⠀⠀<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prototipo/10².png" width="250"></p>
 <br>
 
 Após a aprovação, o representante solicita a avaliação do cliente e finaliza o atendimento:
 
-<p><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prototipo/11.png" width="250"></p>
+<p><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prototipo/11².png" width="250"></p>
 <br>
 
 Através da opção "Histórico de atendimento" no Painel do administrador, é possível consultar o feedback do chamado:
