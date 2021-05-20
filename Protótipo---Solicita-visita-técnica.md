@@ -15,7 +15,7 @@
 <p align="center">Após isso, temos uma tela onde é possível escolher a marca do aparelho:</p>
 
 <p align="center"><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/3.png" width="250">
-<p align="center">Caso o nome da marca não esteja especificado no menu, é selecionado a opção "outro", que redireciona para essa tela onde se pode digitar o nome da maraca:</p>
+<p align="center">Caso o nome da marca não esteja especificado no menu, é selecionado a opção "outro", que redireciona para essa tela onde se pode digitar o nome da marca:</p>
 
 <p align="center"><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/4.png" width="250">
 <p align="center"> Aqui é descrito detalhadamente o problema do aparelho:</p>
