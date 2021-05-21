@@ -1,0 +1,1 @@
+https://github.com/JoaoDQueiroz/Winx/wiki/Diagrama-de-sequ%C3%AAncia---Realiza-atendimento
