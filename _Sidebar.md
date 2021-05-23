@@ -23,5 +23,5 @@
 
 **Diagrama de sequência**
 * [Diagrama de sequência - Solicita visita técnica](https://github.com/JoaoDQueiroz/Winx/wiki/Diagrama-de-sequência---Solicita-visita-técnica)
-* [Diagrama de sequência - Aprova solicitação](https://github.com/JoaoDQueiroz/Winx/wiki)
+* [Diagrama de sequência - Aprova solicitação](https://github.com/JoaoDQueiroz/Winx/wiki/Diagrama-de-sequência---Aprova-solicitação)
 * [Diagrama de sequência - Realiza atendimento](https://github.com/JoaoDQueiroz/Winx/wiki/Diagrama-de-sequ%C3%AAncia---Realiza-atendimento)
