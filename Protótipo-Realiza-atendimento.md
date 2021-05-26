@@ -28,6 +28,7 @@ Clicando no botão "detalhar" ele insere os detalhes da solicitação que seriam
 ![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prot%C3%B3tipo%20Realiza%20Visita%20T%C3%A9cnica/5.PNG?raw=true) <img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prot%C3%B3tipo%20Realiza%20Visita%20T%C3%A9cnica/8.PNG?raw=tru" width="310">
 
 Após clicar no botão "enviar" o sistema informa que os detalhes foram enviados com sucesso para o administrador da Winx e deverá aguardar o pagamento ser efetuado.
+
 ![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prot%C3%B3tipo%20Realiza%20Visita%20T%C3%A9cnica/6.PNG?raw=true)
 
 Depois de clicar em "sim" para finalizar o chamado o sistema entenderá que ocorreu tudo bem com a solicitação e a realização do atendimento e então finalizará o chamado.
