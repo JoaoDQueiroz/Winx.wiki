@@ -22,8 +22,8 @@
 | ------------------- | ------------------- |
 | 1. Busca por solicitações pendentes; |  2. Sistema encaminha informações da solicitação para um técnico disponível; |
 |  3. Técnico recebe ordem de atendimento detalhado; |  4. Sistema envia ao técnico confirmação de presença; |
-|  5. Técnico confirma presença; <br>6. Técnico encaminha via sistema qual será o reparo necessário, peças e valor do atendimento; <br>|  7. Sistema recebe os valores detalhados pelo técnico; <br> 8. Sistema avalia e aprova se serviços e valores estão compatíveis com o serviço feito; <br> 9. Sistema envia ao cliente opções de pagamento on-line; <br> 10. Sistema recebe o pagamento do cliente; <br> 11. Sistema efetua pagamento ao técnico; |
-|  12. Técnico recebe pagamento pelo serviço realizado;; <br> 13. Técnico finaliza serviço pelo sistema; |   |
+|  5. Técnico confirma presença; <br>6. Técnico encaminha via sistema qual será o reparo necessário, peças e valor do atendimento; <br>|  7. Sistema recebe os valores detalhados pelo técnico; <br> 8. Sistema avalia e aprova se serviços e valores estão compatíveis com o serviço feito; |
+|  9. Técnico finaliza serviço pelo sistema; |   |
 
 
 ## Fluxos Alternativos:
