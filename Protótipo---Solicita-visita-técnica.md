@@ -35,26 +35,3 @@
 <p align="center"> Em seguida, é mostrado uma tela confirmando que a solicitação foi enviada, e uma opção de voltar ao menu:</p>
 
 <p align="center"><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/9.png" width="250">
-<p align="center"> Após ser redirecionado ao Menu, temos a opção "Minhas Solicitações" que redireciona á esta tela, onde o cliente consegue ver todas suas solicitações:</p>
-
-<p align="center"><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/10.png" width="250">
-<p align="center"> Caso seja selecionada a opção "ver status", é exibida esta tela, onde consta o status do chamado, e outras informações relevantes referente á solicitação:</p>
-
-<p align="center"><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/11.png" width="250">
-<p align="center"> Depois ter voltado ao menu, temos a opção "Pagamentos", que caso selecionado , exibe essa tela , com informações referentes aos chamados que já foram pagos, e os pendentes:</p>
-
-<p align="center"><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/12.png" width="250">
-<p align="center">Ao clicar em um chamado com pagamento pendente, é exibido esta tela:</p>
-
-<p align="center"><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/13.png" width="250">
-<p align="center"> Logo após de confirmado ao pagamento, é exibido esta tela solicitando a avaliação do serviço executado:</p>
-
-<p align="center"><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/14.png" width="250">
-<p align="center"> Após avaliado serviço, é exibido esta tela , com a opção de voltar ao menu:</p>
-
-<p align="center"><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Protótipo%20Solicita%20Visita%20Técnica/15.png" width="250">
-
-
-
-
-
