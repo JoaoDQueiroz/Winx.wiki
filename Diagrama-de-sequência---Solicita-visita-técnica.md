@@ -8,4 +8,4 @@
 
 # **Diagrama de sequência - Solicita visita técnica**
 
-<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Diagrama%20de%20Sequência%20Inicial/Solicita%20Visita%20Técnica/Diagrama_certo.png">
+<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Diagrama%20de%20Sequência%20Inicial/Solicita%20Visita%20Técnica/Diagrama2.png">
