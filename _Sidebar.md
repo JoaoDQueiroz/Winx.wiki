@@ -28,5 +28,5 @@
 
 **Diagrama de sequência Completo e diagrama de classe de Projeto**
 * [UC001 Solicita visita técnica](https://github.com/JoaoDQueiroz/Winx/wiki/Diagrama-de-sequência---Solicita-visita-técnica)
-* [UC002 Aprova solicitação](https://github.com/JoaoDQueiroz/Winx/wiki/Diagrama-de-sequência---Aprova-solicitação)
+* [UC002 Aprova solicitação](https://github.com/JoaoDQueiroz/Winx/wiki/Diagrama-de-Sequencia-Completo--e-Diagrama-de-classe-de-projeto---Aprova-solicitação)
 * [UC003 Realiza atendimento](https://github.com/JoaoDQueiroz/Winx/wiki/Diagrama-de-Sequencia-Completo---Realiza-Atendimento)
