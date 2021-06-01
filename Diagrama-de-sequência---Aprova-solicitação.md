@@ -10,5 +10,5 @@
 5. Direciona solicitação;
 9. Aprova valores do serviço;
 
-<p align="center"><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Diagrama%20de%20Sequência%20Inicial/Aprova%20Solicitação/seqInicial.png" ></p>
+<p align="center"><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Diagrama%20de%20Sequência%20Inicial/Aprova%20Solicitação/attsqInicial.png" ></p>
 <br>
