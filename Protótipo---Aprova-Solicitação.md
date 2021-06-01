@@ -18,5 +18,5 @@ O painel do administrador será exibido, através da opção "Solicitações pen
 <br>
 
 Ao selecionar a solicitação com maior nível de prioridade, o sistema exibe os detalhes da solicitação e o representante aprova direcionando o chamado para o técnico mais próximo do local de atendimento:
-<p><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prototipo/4.png" width="250">⠀⠀<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prototipo/5.png" width="250">⠀⠀<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prototipo/6².png" width="250"></p>
+<p><img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prototipo/4.png" width="250">⠀⠀<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prototipo/alteracao01.png" width="250">⠀⠀<img src="https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prototipo/alteracao2.png" width="250"></p>
 <br>
