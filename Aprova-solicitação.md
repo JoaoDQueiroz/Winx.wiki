@@ -13,7 +13,7 @@
 |  Nome | Aprova Solicitação  |
 |  Atores | Winx Assistência Técnica (Principal); <br> Representante Winx;  |
 |  Sumário | Aprovar solicitação de atendimento feita por um cliente e disponibilizar serviço para um técnico da Winx Assistência Técnica  |
-|  Complexidade | Alta  |
+|  Complexidade | Média  |
 |  Pré condições | Deve existir pelo menos uma solicitação de atendimento feita por um cliente   |
 |  Pós condições | Solicitação de atendimento é aprovada; <br> A solicitação de atendimento é enviada para um técnico; |
 |  Pontos de Inclusão |  Não há |
