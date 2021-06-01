@@ -25,7 +25,7 @@
 | ------------------- | ------------------- |
 |  1. Representante da Winx busca por solicitações pendentes;  |  2. Sistema exibe as solicitações de atendimento pendentes por nível de prioridade;  |
 |  3. Representante escolhe a solicitação com maior prioridade; |  4. Sistema exibe informações detalhadas da solicitação; |
-|  5. Representante Aprova solicitação direcionando para o técnico mais próximo do local de atendimento; |  6. Sistema registra a solicitação; <br> |
+|  5. Representante Aprova solicitação direcionando para o técnico mais próximo do local de atendimento; |  6. Sistema registra a aprovação da solicitação; <br> |
 
 ### **Fluxos Alternativos**
 
