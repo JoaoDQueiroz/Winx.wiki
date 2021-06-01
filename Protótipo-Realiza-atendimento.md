@@ -4,7 +4,7 @@ TIA: 41903511
 # Protótipo de tela do caso de uso Realiza Atendimento
 
 ## GIF
-![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prot%C3%B3tipo/20210518_145507.gif?raw=true)
+![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Prot%C3%B3tipo%20Realiza%20Visita%20T%C3%A9cnica/realizaatendimentoPrototipo.gif?raw=true)
 
 # Passo a Passo:
 No primeiro passo o sistema envia uma mensagem ao técnico informando que existe um atendimento para ele:
