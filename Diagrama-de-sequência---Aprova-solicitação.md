@@ -10,4 +10,4 @@
 5. Direciona solicitação;
 9. Aprova valores do serviço;
 
-![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Diagrama%20de%20Sequência%20Inicial/Aprova%20Solicitação/Diagrama%20de%20Sequência%20Inicial%20_%20UC001-João.png)
+![](https://github.com/JoaoDQueiroz/Winx/blob/main/wiki_images/Diagrama%20de%20Sequência%20Inicial/Aprova%20Solicitação/Diagrama%20de%20Sequência%20Inicial%20_%20UC001-João%20(1).png)
